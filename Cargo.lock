@@ -3573,9 +3573,9 @@ dependencies = [
 
 [[package]]
 name = "mongreldb-core"
-version = "0.67.1"
+version = "0.70.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2f083cd3094b1742c5eca7dbe76a5ea94b43ac21db2603ca67b26ff8c3e1e943"
+checksum = "0c64b2214cde8f7a8241846f17a729e86b5053888ce265694ef6fde8abb644b0"
 dependencies = [
  "aes-gcm",
  "arc-swap",
@@ -3614,18 +3614,18 @@ dependencies = [
 
 [[package]]
 name = "mongreldb-fault"
-version = "0.67.1"
+version = "0.70.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3e7149500452812ba10398e3e92409a9fa17f7d2fc077c2a8ceecd56b11e476e"
+checksum = "4a837ba357b635dac2175f0ee56783f493f9c24910785000ed41993c556938e6"
 dependencies = [
  "thiserror 2.0.21",
 ]
 
 [[package]]
 name = "mongreldb-log"
-version = "0.67.1"
+version = "0.70.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9daf137bb54145d72b2e3c06b8ac4c5c41ec3c6187bba6e4caeece085b1fe5f7"
+checksum = "79f8bcd5f50a7e2b3ef19214afc3751965fda74eab6722484737f5a0848b6e16"
 dependencies = [
  "mongreldb-types",
  "serde",
@@ -3635,9 +3635,9 @@ dependencies = [
 
 [[package]]
 name = "mongreldb-types"
-version = "0.67.1"
+version = "0.70.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f6e1b41682a50f194b566869f36ef0e621886bd6ddeef2f298039511cc04ff3f"
+checksum = "de632b673fdf871939f7adcd43900ab692dcf63a0206d7a8bdc7f0e484b2d1cd"
 dependencies = [
  "getrandom 0.4.3",
  "serde",
@@ -4171,7 +4171,7 @@ dependencies = [
 
 [[package]]
 name = "onQ"
-version = "1.19.0"
+version = "1.19.1"
 dependencies = [
  "base64 0.23.1",
  "chrono",
@@ -4233,7 +4233,7 @@ dependencies = [
 
 [[package]]
 name = "onq-core"
-version = "1.19.0"
+version = "1.19.1"
 dependencies = [
  "aes-gcm",
  "argon2",
@@ -4270,11 +4270,11 @@ dependencies = [
 
 [[package]]
 name = "onq-plugin-sdk"
-version = "1.19.0"
+version = "1.19.1"
 
 [[package]]
 name = "onq-test-utils"
-version = "1.19.0"
+version = "1.19.1"
 dependencies = [
  "mongreldb-core",
  "onq-core",
