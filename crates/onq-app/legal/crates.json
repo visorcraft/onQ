@@ -787,7 +787,7 @@
   },
   {
     "name": "curve25519-dalek",
-    "version": "5.0.0",
+    "version": "5.1.0",
     "license": "BSD-3-Clause",
     "repository": "https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek"
   },
@@ -3211,7 +3211,7 @@
   },
   {
     "name": "serde_json",
-    "version": "1.0.154",
+    "version": "1.0.157",
     "license": "MIT OR Apache-2.0",
     "repository": "https://github.com/serde-rs/json"
   },

@@ -236,7 +236,7 @@ Regenerate with `scripts/regen-credits.sh`.
 
 - `alloc-no-stdlib` 3.0.0 — https://github.com/dropbox/rust-alloc-no-stdlib
 - `alloc-stdlib` 0.3.0 — https://github.com/dropbox/rust-alloc-no-stdlib
-- `curve25519-dalek` 5.0.0 — https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek
+- `curve25519-dalek` 5.1.0 — https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek
 - `ed25519-dalek` 3.0.0 — https://github.com/dalek-cryptography/curve25519-dalek/tree/main/ed25519-dalek
 - `subtle` 2.6.1 — https://github.com/dalek-cryptography/subtle
 - `zstd` 0.14.5 — https://github.com/gyscos/zstd-rs
@@ -711,7 +711,7 @@ Regenerate with `scripts/regen-credits.sh`.
 - `serde_core` 1.0.229 — https://github.com/serde-rs/serde
 - `serde_derive` 1.0.229 — https://github.com/serde-rs/serde
 - `serde_derive_internals` 0.29.1 — https://github.com/serde-rs/serde
-- `serde_json` 1.0.154 — https://github.com/serde-rs/json
+- `serde_json` 1.0.157 — https://github.com/serde-rs/json
 - `serde_repr` 0.1.21 — https://github.com/dtolnay/serde-repr
 - `serde_spanned` 0.6.9 — https://github.com/toml-rs/toml
 - `serde_spanned` 1.1.3 — https://github.com/toml-rs/toml
