@@ -468,15 +468,15 @@ Regenerate with `scripts/regen-credits.sh`.
 - `winreg` 0.56.0 — https://github.com/gentoo90/winreg-rs
 - `x11` 2.21.0 — https://github.com/AltF02/x11-rs.git
 - `x11-dl` 2.21.0 — https://github.com/AltF02/x11-rs.git
-- `zbus` 5.19.0 — https://github.com/z-galaxy/zbus/
-- `zbus_macros` 5.19.0 — https://github.com/z-galaxy/zbus/
+- `zbus` 5.19.2 — https://github.com/z-galaxy/zbus/
+- `zbus_macros` 5.19.2 — https://github.com/z-galaxy/zbus/
 - `zbus_names` 4.3.5 — https://github.com/z-galaxy/zbus/
 - `zcheapstr` 1.4.0 — https://github.com/z-galaxy/zcheapstr/
 - `zip` 9.8.2 — https://github.com/zip-rs/zip2
 - `zmij` 1.0.23 — https://github.com/dtolnay/zmij
-- `zvariant` 5.15.1 — https://github.com/z-galaxy/zbus/
+- `zvariant` 5.15.2 — https://github.com/z-galaxy/zbus/
 - `zvariant_derive` 5.15.1 — https://github.com/z-galaxy/zbus/
-- `zvariant_utils` 4.2.0 — https://github.com/z-galaxy/zbus/
+- `zvariant_utils` 4.2.1 — https://github.com/z-galaxy/zbus/
 
 ## MIT OR Apache-2.0
 
@@ -625,10 +625,10 @@ Regenerate with `scripts/regen-credits.sh`.
 - `markup5ever` 0.40.0 — https://github.com/servo/html5ever
 - `memmap2` 0.9.12 — https://github.com/RazrFalcon/memmap2-rs
 - `mime` 0.3.18 — https://github.com/hyperium/mime
-- `mongreldb-core` 0.70.4 — https://github.com/visorcraft/MongrelDB
-- `mongreldb-fault` 0.70.4 — https://github.com/visorcraft/MongrelDB
-- `mongreldb-log` 0.70.4 — https://github.com/visorcraft/MongrelDB
-- `mongreldb-types` 0.70.4 — https://github.com/visorcraft/MongrelDB
+- `mongreldb-core` 0.71.0 — https://github.com/visorcraft/MongrelDB
+- `mongreldb-fault` 0.71.0 — https://github.com/visorcraft/MongrelDB
+- `mongreldb-log` 0.71.0 — https://github.com/visorcraft/MongrelDB
+- `mongreldb-types` 0.71.0 — https://github.com/visorcraft/MongrelDB
 - `monostate` 0.1.18 — https://github.com/dtolnay/monostate
 - `monostate-impl` 0.1.18 — https://github.com/dtolnay/monostate
 - `ndarray` 0.17.2 — https://github.com/rust-ndarray/ndarray
@@ -723,7 +723,7 @@ Regenerate with `scripts/regen-credits.sh`.
 - `servo_arc` 0.4.3 — https://github.com/servo/stylo
 - `servo_arc` 0.5.0 — https://github.com/servo/stylo
 - `sha2` 0.10.9 — https://github.com/RustCrypto/hashes
-- `sha2` 0.11.2 — https://github.com/RustCrypto/hashes
+- `sha2` 0.11.3 — https://github.com/RustCrypto/hashes
 - `shlex` 2.0.1 — https://github.com/comex/rust-shlex
 - `signal-hook-registry` 1.4.8 — https://github.com/vorner/signal-hook
 - `simdutf8` 0.1.5 — https://github.com/rusticstuff/simdutf8

@@ -413,9 +413,11 @@ mod tests {
         let retrievers = q.to_retrievers(&vec);
         for r in &retrievers {
             let k = match r {
-                Retriever::Ann { k, .. } => *k,
-                Retriever::Sparse { k, .. } => *k,
-                Retriever::MinHash { k, .. } => *k,
+                Retriever::Ann { k, .. }
+                | Retriever::Sparse { k, .. }
+                | Retriever::MinHash { k, .. }
+                | Retriever::Bm25 { k, .. }
+                | Retriever::LearnedSparse { k, .. } => *k,
             };
             assert_eq!(k, 17, "retriever must honor self.limit");
         }
