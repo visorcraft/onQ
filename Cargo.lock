@@ -50,6 +50,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "54dae3d1d7b8956f3506c4e999a74e77f932a59153ccf38ab8cf96db74bb9dc0"
 dependencies = [
  "cfg-if",
+ "getrandom 0.3.4",
  "getrandom 0.4.3",
  "once_cell",
  "serde",
@@ -873,7 +874,7 @@ version = "3.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "faf9468729b8cbcea668e36183cb69d317348c2e08e994829fb56ebfdfbaac34"
 dependencies = [
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -1220,7 +1221,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d045de693cb712d0b22c6a64be5b953f67b3ce00ab5ad3dd5d8b441886ab8e1a"
 dependencies = [
  "quote",
- "syn 3.0.10",
+ "syn 2.0.119",
 ]
 
 [[package]]
@@ -1503,7 +1504,7 @@ dependencies = [
  "libc",
  "option-ext",
  "redox_users",
- "windows-sys 0.61.2",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -1741,7 +1742,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e35d6e78f4cebb90e51d543db8fe41528851d6deeef6ef21ebd4bfdc1e784776"
 dependencies = [
  "libc",
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -3573,9 +3574,9 @@ dependencies = [
 
 [[package]]
 name = "mongreldb-core"
-version = "0.71.1"
+version = "0.72.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "be4548ce88bf1c342ba6dd46c3595c7839cdb6471063fba1c5a8ec29fb7334a5"
+checksum = "e5b6e6d2379c985b973dc74e632b1def4f9688261f7d460a769f8a9d5d6cf0b9"
 dependencies = [
  "aes-gcm",
  "arc-swap",
@@ -3614,18 +3615,18 @@ dependencies = [
 
 [[package]]
 name = "mongreldb-fault"
-version = "0.71.1"
+version = "0.72.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "69e6adb414e2e58e314ac18fd1736e55abef331a7cf3996a67aabd37c26ef315"
+checksum = "8307e4c40f4f4fa10a4f431f623f2ea74b4ca65983db89e2d558dbcc885116e1"
 dependencies = [
  "thiserror 2.0.21",
 ]
 
 [[package]]
 name = "mongreldb-log"
-version = "0.71.1"
+version = "0.72.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0d75d28cbe217f87e81e445c8b931459f419167d5b3dc30a6c8b18a827a7757c"
+checksum = "66b0e0c593c11813ea941066ea9a11e9be8029d998c63c5acfa91f60bf2d7041"
 dependencies = [
  "mongreldb-types",
  "serde",
@@ -3635,9 +3636,9 @@ dependencies = [
 
 [[package]]
 name = "mongreldb-types"
-version = "0.71.1"
+version = "0.72.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "09ba9c59a33a06106199aeaabaf918a55a55ef8eb4f14f3a2f21d43bc3d406fd"
+checksum = "c1617c1d1c0d35441a127881f80b0ff7858fc5c516a9535aa41f31460be80cfa"
 dependencies = [
  "getrandom 0.4.3",
  "serde",
@@ -3817,7 +3818,7 @@ version = "0.50.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7957b9740744892f114936ab4a57b3f487491bbeafaf8083688b16841a4240e5"
 dependencies = [
- "windows-sys 0.61.2",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -4171,7 +4172,7 @@ dependencies = [
 
 [[package]]
 name = "onQ"
-version = "1.21.0"
+version = "1.22.0"
 dependencies = [
  "base64 0.23.1",
  "chrono",
@@ -4233,7 +4234,7 @@ dependencies = [
 
 [[package]]
 name = "onq-core"
-version = "1.21.0"
+version = "1.22.0"
 dependencies = [
  "aes-gcm",
  "argon2",
@@ -4270,11 +4271,11 @@ dependencies = [
 
 [[package]]
 name = "onq-plugin-sdk"
-version = "1.21.0"
+version = "1.22.0"
 
 [[package]]
 name = "onq-test-utils"
-version = "1.21.0"
+version = "1.22.0"
 dependencies = [
  "mongreldb-core",
  "onq-core",
@@ -4926,7 +4927,7 @@ dependencies = [
  "once_cell",
  "socket2",
  "tracing",
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -5300,7 +5301,7 @@ dependencies = [
  "errno",
  "libc",
  "linux-raw-sys",
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -5359,7 +5360,7 @@ dependencies = [
  "security-framework",
  "security-framework-sys",
  "webpki-root-certs",
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -6588,10 +6589,10 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 dependencies = [
  "fastrand",
- "getrandom 0.4.3",
+ "getrandom 0.3.4",
  "once_cell",
  "rustix",
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -7637,7 +7638,7 @@ version = "0.1.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22"
 dependencies = [
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -7987,7 +7988,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7d6f32a0ff4a9f6f01231eb2059cc85479330739333e0e58cadf03b6af2cca10"
 dependencies = [
  "cfg-if",
- "windows-sys 0.61.2",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
