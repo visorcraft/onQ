@@ -468,8 +468,8 @@ Regenerate with `scripts/regen-credits.sh`.
 - `winreg` 0.56.0 — https://github.com/gentoo90/winreg-rs
 - `x11` 2.21.0 — https://github.com/AltF02/x11-rs.git
 - `x11-dl` 2.21.0 — https://github.com/AltF02/x11-rs.git
-- `zbus` 5.19.2 — https://github.com/z-galaxy/zbus/
-- `zbus_macros` 5.19.2 — https://github.com/z-galaxy/zbus/
+- `zbus` 5.19.3 — https://github.com/z-galaxy/zbus/
+- `zbus_macros` 5.19.3 — https://github.com/z-galaxy/zbus/
 - `zbus_names` 4.3.5 — https://github.com/z-galaxy/zbus/
 - `zcheapstr` 1.4.0 — https://github.com/z-galaxy/zcheapstr/
 - `zip` 9.8.2 — https://github.com/zip-rs/zip2

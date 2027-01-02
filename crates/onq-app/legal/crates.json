@@ -4591,7 +4591,7 @@
   },
   {
     "name": "zbus",
-    "version": "5.19.2",
+    "version": "5.19.3",
     "license": "MIT",
     "repository": "https://github.com/z-galaxy/zbus/"
   },
@@ -4603,7 +4603,7 @@
   },
   {
     "name": "zbus_macros",
-    "version": "5.19.2",
+    "version": "5.19.3",
     "license": "MIT",
     "repository": "https://github.com/z-galaxy/zbus/"
   },
